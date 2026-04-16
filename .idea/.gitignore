@@ -1,0 +1,5 @@
+.java
+*.yml
+# Default ignored files
+/shelf/
+/workspace.xml
